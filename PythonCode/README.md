@@ -1,20 +1,44 @@
 
-<center><img hight='200' width='900' src='https://ciracollege.com/wp-content/uploads/2020/11/How-to-Learn-Python.jpg'/></center>
-<h2>Here  all Python Projects</h2>
+# Ai Base CCTV project
 
-<h6>Here i upload my all python project that done by me</h6>
-
-<h2>How to install python </h2>
-
-<h3>For Windows </h3>
-
-You can Download Letst Python Binary from <a href='https://www.python.org/downloads/'>Click Here </a>
-
-<h3>For Linux </h3>
-
-<h6>Using APT Pakage manager  </h6>
- 
- ``` sudo apt install python3 python3-pip  ```
+That is a project by me AI Based CCTV intrigration that make CCTV more effective in realtime . 
 
 
 
+
+## Deployment
+
+To deploy this project run. you have to install python as a programming language & Dependency will python-opencv, face_recognition,cvzone, python firebase 
+
+
+## Install python 
+
+To install python3.11 code download python from <a href='https://www.python.org/downloads/release/python-3119/'>Link</a>
+
+<u>For Linux </u>
+
+```bash
+ sudo apt install python3
+```
+
+## install Dependency 
+
+Install python dependency just copy and pest command .
+
+```
+pip3 install python-opencv face_recognition firebase numpy pyrebase watchdog
+pip3 install  dlib-19.22.99-cp310-cp310-win_amd64.whl
+```
+## Run Code
+
+After all successful install, you can run your code following Command
+
+```
+python3 testCode2.py
+```
+
+## Firebase Authentication 
+
+For firebase authentication , place your firebase.json file into lib folder 
+
+For any query , You can email me at rafsanthegeneral@gmail.com
